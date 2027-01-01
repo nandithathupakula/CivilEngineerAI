@@ -54,7 +54,3 @@ streamlit run app.py
 ## Project Status
 
 Currently under development. Future improvements include enhanced document processing, scalable retrieval, improved AI response quality, and cloud deployment.
-
-## License
-
-This project is currently maintained as a private development project.
