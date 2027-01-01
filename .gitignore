@@ -1,0 +1,35 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Vector database (generated locally)
+chroma_db/
+
+# Uploaded documents
+uploads/
+
+# OS and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs and build files
+*.log
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Generated vector databases
+db/
+chroma_db/
